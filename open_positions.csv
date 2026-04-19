@@ -1,0 +1,27 @@
+ticker,name,quantity,Unnamed: 0.5,Unnamed: 0.4,Unnamed: 0.3,Unnamed: 0.2,Unnamed: 0.1,Unnamed: 0,Nom,Secteur,secteur_base,is_etf,value_today,leaf_name
+ATD.TO,Alimentation Couche-Tard,18.0,0,0.0,0.0,0.0,0.0,0.0,Alimentation Couche-Tard,Conso de base,Conso de base,Non-ETF,1400.9400329589844,ATD.TO
+BCE.TO,BCE Inc.,58.0,2,2.0,2.0,2.0,2.0,2.0,BCE Inc.,Service Telecom,Service Telecom,Non-ETF,1873.3999557495117,BCE.TO
+BIP-UN.TO,Brookfield Infrastructure Partners,31.0,4,4.0,4.0,4.0,4.0,4.0,Brookfield Infrastructure Partners,Industriel,Industriel,Non-ETF,1568.2900047302246,BIP-UN.TO
+BNS.TO,Bank of Nova Scotia (The),30.0,32,32.0,32.0,32.0,,,Bank of Nova Scotia (The),Finance,Finance,Non-ETF,3025.499954223633,BNS.TO
+CNR.TO,Canadian National Railway,20.0,5,5.0,5.0,5.0,5.0,5.0,Canadian National Railway,Industriel,Industriel,Non-ETF,3045.1998901367188,CNR.TO
+CVE.TO,Cenovus Energy,24.0,7,7.0,7.0,7.0,7.0,7.0,Cenovus Energy,Énergie,Énergie,Non-ETF,859.1999816894531,CVE.TO
+DOL.TO,Dollarama,23.0,8,8.0,8.0,8.0,8.0,8.0,Dollarama,Conso Discr,Conso Discr,Non-ETF,4066.8601684570312,DOL.TO
+FTS.TO,Fortis Inc.,32.0,9,9.0,9.0,9.0,9.0,9.0,Fortis Inc.,Utilities,Utilities,Non-ETF,2551.0400390625,FTS.TO
+HXE.TO,Horizons S&P/TSX Capped Energy ETF,277.0,10,10.0,10.0,10.0,10.0,10.0,Horizons S&P/TSX Capped Energy ETF,Énergie - ETF,Énergie,ETF,15700.360084533691,HXE.TO - ETF
+IAG.TO,IA Financial Corporation,55.0,11,11.0,11.0,11.0,11.0,11.0,IA Financial Corporation,Finance,Finance,Non-ETF,0.0,IAG.TO
+IVN.TO,Ivanhoe Mines,80.0,12,12.0,12.0,12.0,12.0,12.0,Ivanhoe Mines,Matériaux de base,Matériaux de base,Non-ETF,920.0,IVN.TO
+MFC.TO,Manulife Financial,213.0,17,17.0,17.0,17.0,17.0,17.0,Manulife Financial,Finance,Finance,Non-ETF,10769.280292510986,MFC.TO
+MG.TO,Magna International Inc.,28.0,29,29.0,29.0,29.0,29.0,29.0,Magna International Inc.,Conso Discr,Conso Discr,Non-ETF,2240.5599060058594,MG.TO
+MRU.TO,Métro Inc.,15.0,18,18.0,18.0,18.0,18.0,18.0,Métro Inc.,Conso de base,Conso de base,Non-ETF,1393.9500045776367,MRU.TO
+NTR.TO,Nutrien Ltd.,23.0,22,22.0,22.0,22.0,22.0,22.0,Nutrien Ltd.,Matériaux de base,Matériaux de base,Non-ETF,2348.989936828613,NTR.TO
+QSR.TO,Restaurant Brands International,10.0,23,23.0,23.0,23.0,23.0,23.0,Restaurant Brands International,Conso Discr,Conso Discr,Non-ETF,1057.300033569336,QSR.TO
+T.TO,TELUS Corporation,117.0,33,33.0,33.0,,,,TELUS Corporation,Service Telecom,Service Telecom,Non-ETF,1919.9699821472168,T.TO
+TA.TO,TransAlta Corporation,120.0,31,31.0,31.0,31.0,31.0,,TransAlta Corporation,Utilities,Utilities,Non-ETF,2323.200073242187,TA.TO
+TIH.TO,Toromont Industries,15.0,25,25.0,25.0,25.0,25.0,25.0,Toromont Industries,Industriel,Industriel,Non-ETF,3163.2000732421875,TIH.TO
+TOU.TO,Tourmaline Oil,38.0,26,26.0,26.0,26.0,26.0,26.0,Tourmaline Oil,Énergie,Énergie,Non-ETF,2325.600028991699,TOU.TO
+WCN.TO,Waste Connections,20.0,27,27.0,27.0,27.0,27.0,27.0,Waste Connections,Industriel,Industriel,Non-ETF,4467.39990234375,WCN.TO
+XFN.TO,iShares S&P/TSX Capped Financials ETF,297.0,13,13.0,13.0,13.0,13.0,13.0,iShares S&P/TSX Capped Financials ETF,Finance - ETF,Finance,ETF,23878.800453186035,XFN.TO - ETF
+XIT.TO,iShares S&P/TSX Capped Information Tech ETF,112.0,14,14.0,14.0,14.0,14.0,14.0,iShares S&P/TSX Capped Information Tech ETF,Tech - ETF,Tech,ETF,7216.1600341796875,XIT.TO - ETF
+XMA.TO,iShares S&P/TSX Global Mining ETF,295.0,16,16.0,16.0,16.0,16.0,16.0,iShares S&P/TSX Global Mining ETF,Matériaux de base - ETF,Matériaux de base,ETF,14499.250450134277,XMA.TO - ETF
+XRE.TO,iShares S&P/TSX Capped REIT Index ETF,137.0,15,15.0,15.0,15.0,15.0,15.0,iShares S&P/TSX Capped REIT Index ETF,Immobilier - ETF,Immobilier,ETF,2215.2900104522705,XRE.TO - ETF
+ZIN.TO,BMO Equal Weight Industrials Index ETF,65.0,1,1.0,1.0,1.0,1.0,1.0,BMO Equal Weight Industrials Index ETF,Industriel - ETF,Industriel,ETF,3595.150089263916,ZIN.TO - ETF

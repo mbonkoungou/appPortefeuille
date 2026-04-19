@@ -1,0 +1,33 @@
+Analyste et date de recommandation
+
+Nom société nom ticker capitalisation small mid big
+
+fit avec thèse investissement (siège social canada, ESG, instrument éligible)
+
+Description de l'entreprise (chatbot?)
+
+ajouter logique page de simulation ici (portefeuille avant/après selon secteur)
+
+Infos transactions :
+
+vente achat réduction renforcement, qté, prix, pas besoin cash initial et final, mais on doit dire si on utilise cash ou etf (montant qu'on vend en etf et montant qu'on vend en cash)
+
+Secteur du titre
+
+section 4 repenser les chiffres, aussi timeframe de 3 ans ou 5 ans ?
+
+Moteur catalyseur risque 2 chacun dans le meilleur des cas. Ça peut être un texte continu pour cette section 
+
+trouver un comparable ticker et FNB (si on entre américain ça génère pas le graphe par contre)
+
+retirer alpha à calculer
+
+fit portefeuille check list avec 4 options : 
+β portefeuille 0,85-1,10 
+Limite Sectorielle Écart vs Indice < ± 3% 
+Allocation actions entre 50 % à 100 % (cible 100 %) 
+Allocation FNB entre 0 % à 50 % (cible 0 %)
+
+Sortie: cible de prix pour sortir, horizon estimé (entre 3 et 5 ans), bris de thèse, bêta du portefeuille (à l'instant t, si on achète le titre notre beta devient de combien mais on regarde dans le passé sur l'année par exemple)
+
+Justification des exceptions si existe / commentaires

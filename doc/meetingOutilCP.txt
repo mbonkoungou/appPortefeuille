@@ -1,0 +1,33 @@
+données importantes du CP :
+
+à quoi ressemble le portefeuille si on rajoute un titre (pas définitif)
+
+onglet watchlist (titres étudiés en CP mais pas achetés, titres pas achetés en général)
+
+pour la watchlist, avoir un lien vers lien
+
+prix cible (?) si dans yfinance sinon chercher
+
+Dynamique de marché dans le paragraphe ( déjà fait techniquement )
+
+Chiffre d'affaire, EBITDA (pour une mine on a x% du chiffre d'aff. qui vient du cuir, y% qui vient du silver, etc.) donc ça serait d'écrire la composition du chiffre d'affaires
+
+si possible, slide 26 CP3 aller chercher les infos des concurrents comparables
+
+slide 27 Valuation vs earning growths, net debt/EBITDA ratio (si possible)
+
+slide 29 très important, projection pas nécessaire, pour année en cours on met TTM (12 derniers mois) et pour les autres on met 5 années. Essayer pour le formattage de faire comme slide 49 (exemple page financials de yfinance sur shopify), le plus de granularité on a le mieux c'est. ROIC on fait le calcul par nous-même, WACC aussi. 
+
+Faire la même chose que slide 49 mais par quarts si possible (ex faire 4 derniers quarts et on montre le CA, EBITDA, etc.)
+
+Valorisation :
+
+P/E, forward P/E (c'est une estimation donc nécessaire en ligne, il faut prendre toujours la même source parce que ça peut varier), P/E du marché (tsx et etf du sous-secteur), EBITDA, Price to share, Dette / fond propre, ratio dette nette / EBITDA, 
+
+Graphiques :
+
+Waterfall, on part du chiffre d'affaires pour arriver au résultat net et on fait un graphique à bandes
+
+Si possible avoir un calendrier des earnings, regarder si c'est possible d'avoir les dernières dates de earnings, dernier earnings en pdf, dates des dividendes aussi
+
+micro on mettrait des nouveaux titres, changer micro actuel dans une page séparée.

@@ -1,0 +1,39 @@
+:root {
+  --primary: #4B000A;
+  --secondary: #ECE3CF;
+}
+
+/* Header */
+header[data-testid="stHeader"] {
+    height: 100px !important;
+}
+
+/* Segmented control container */
+.st-key-nav_control {
+    position: fixed;
+    top: 40px;
+    z-index: 10000000;
+}
+
+div[data-baseweb="segmented-control"] {
+    background-color: rgba(75, 0, 10, 0.15);
+}
+
+/* Bouton déconnexion */
+.st-key-disconnect-btn button {
+    position: fixed !important;
+    top: 35px;
+    right: 180px;
+    width: auto !important;
+    display: inline-block !important;
+    padding: 6px 14px !important;
+    z-index: 10000000;
+}
+
+/* Inputs auth */
+.st-key-auth-username input,
+.st-key-auth-password input {
+    max-width: 300px !important;
+    width: 100% !important;
+}
+

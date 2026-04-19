@@ -1,0 +1,102 @@
+Ce document aura pour but de documenter les choix qui auront été faits durant le développement de l'outil. Veuillez vous y référez pour mieux comprendre les choix ou comme documentation pour l'outil en général.
+
+Architecture générale :
+
+Premièrement, nous avons choisi d'utiliser Streamlit pour mettre en place l'outil, car nos connaissances en développement web sont assez limitées pour l'instant, mais surtout car Streamlit est gratuit, assez rapide à mettre en place et très compatible avec tout type de graphiques en Python.
+
+C'est également plutôt simple de connecter des buckets S3 avec Streamlit dans notre contexte.
+
+Nous avons également choisi de partir avec des buckets S3 dans AWS pour le stockage externe, car ils sont fiables, rapide à mettre en place et peu dispendieux. 
+
+Le compte AWS sera unique au pôle investissement et la connexion entre notre bucket et l'application Streamlit est faite en utilisant les secrets Streamlit depuis Streamlit Cloud.
+
+Structure du répertoire Git :
+
+Le répertoire git est assez straightforward. Il contient un script streamlit_app.py qui permet de démarrer l'application, puis ce script appelle les fonctions "run" qui sont présente dans chaque script spécifiques aux pages.
+
+Ces scripts sont dans le dir "app" et contiennent la logique et les graphiques spécifiques aux pages. Tous les éléments communs à toutes les pages se retrouvent dans "common.py".
+
+Pour ce qui est des données peu volumineuses mais très importantes comme les positions, celles-ci sont directement stockées dans le dir pour éviter tout ralentissement non-nécessaire.
+
+Finalement, tout ce qui a attrait à la gestion plus générale des données, comme la connexion au bucket S3 ou pour des fonctions très générales, celles-ci se trouveront dans le dir "datamanager". Ce dossier contient donc des fonctions permettant de traiter les données pour ensuite les afficher, et s'occuper d'aller chercher ces données soit dans le bucket s3 ou dans l'api de yahoo finance.
+
+Répartition des données selon S3 ou local :
+
+Le peu de données qui sont directement présente dans l'application sont souvent des données très petite (rartement plus que quelques KB) et sont contenus dans le dossier data/ de l'application. Ce dossier contient nos positions avec leurs secteurs, leurs compétiteurs et les transactions que nous avons effectué.
+
+Le reste des données sont présentes dans le bucket S3 du compte AWS du pôle investissement. Le bucket se nommme "outilquant-bucket" et contient les prix des titres de notre portefeuille, ainsi que les prix individuels des titres analysés soit comme compétiteurs de nos titres actuels ou comme pistes d'achat. Ces données se trouvent sous le dossier "prices". Nous avons aussi ajouté un dossier se nommant "document justificatifs" qui permet de stocker les documents créés lors de l'achat de titres pour justifier leur achat ou vente. Finalement, le bucket S3 contient également les données microéconomiques des titres analysés (exemple EBITDA, Chiffre d'affaires, etc.) ainsi que les réponses de l'API Claude dans la section "Microeconomic analysis".
+
+Répartition des responsabilités selon les pages :
+
+Page dashboard :
+
+- Affiche la proportion du portefeuille en cash, la valorisation actuelle du portefeuille, ainsi que le rendement depuis le début du portefeuille.
+
+- Affiche les performances du portefeuille dans un graphique en comparaison avec le S&P500 ainsi que le TSX sur la période entrée dans les filtres de la barre verticale.
+
+- Affiche la répartition du portefeuille selon les secteurs dans le portefeuille avec un pie chart interactif. 
+
+- Affiche l'alpha et le bêta du portefeuille selon les deux indices de référence, ainsi que le max drawdown, le VaR et le sharpe ratio.
+
+Page Portfolio Analysis : 
+
+- Affiche le pie chart du dashboard qui correspond à la répartition du portefeuille par secteur, ainsi qu'une timeseries représentant la performance de chaque secteur du portefeuille sur la période de temps sélectionnée. Ces deux visuels suivent le secteur sélectionné dans le filtre de la barre verticale, ainsi il est possible de choisir un secteur en particulier et de voir la performance de chaque portefeuille par rapport à la moyenne du portefeuille.
+
+- Affiche une matrice de corrélation pour voir les dépendances entre les titres d'un secteur en question ou du portefeuille global.
+
+- Affiche l'historique des transactions du portefeuille avec une possibilité de linker une transaction à un document de justification dans le bucket S3. Cela permet donc de comprendre pourquoi la transaction a eu lieu.
+
+- Affiche l'historique des dividendes du portefeuille ainsi que leur montant.
+
+- Affiche une analyse avec clustering en utilisant le modèle de ML "K-means". Utilise les returns du titre, le sharpe ratio et la volatilité pour comprendre les relations cachées entre les titres.
+
+Micro Analysis : 
+
+- Affiche une liste déroulante permettant de sélectionner un titre, puis affiche une analyse générée par claude de ce titre, ainsi que toutes les informations microéconomiques nécessaires lors des CP. Cette page se veut être un simplificateur pour aller chercher les données rapidement lors de l'analyse d'un titre dans un contexte de CP.
+
+Holding Analysis :
+
+- Très similaire à la page précédente, mais se concentre maintenant sur les titres de notre portefeuille au lieu des titres externes.
+
+Chemin habituel des données :
+
+la très grande majorité des données présentes dans l'outil suivent ce chemin lorsqu'on veut aller les chercher dans l'application :
+
+Lorsqu'on veut aller chercher une donnée, on va commencer par regarder si elle existe dans le bucket S3. Si elle existe et qu'elle est à jour, alors on va simplement l'utiliser. Si jamais elle n'existe pas ou n'est pas à jour, alors nous allons appeler l'API nécessaire pour aller chercher la version updatée, puis on va remplacer ou créer le fichier dans le bucket s3.
+
+Ajouter un utilisateur à l’outil (AWS Cognito)
+1. Accéder à AWS
+
+-Se connecter au compte AWS du pôle investissement.
+
+-Dans la barre de recherche en haut, chercher Cognito.
+
+-Cliquer sur User Pools.
+
+2. Accéder au User Pool
+
+-Sélectionner l’unique User Pool existant.
+
+-Dans le menu de gauche, sous User management, cliquer sur Groups.
+
+3. Vérifier que l’utilisateur a créé son compte
+
+Avant de pouvoir l’ajouter à un groupe :
+
+L’utilisateur doit se rendre sur le lien de l’outil.
+
+-Cliquer sur Se connecter.
+
+-Créer son compte (inscription dans l’environnement Cognito).
+
+-Sans cette étape, l’utilisateur n’apparaîtra pas dans les groupes.
+
+4. Ajouter l’utilisateur au groupe approprié
+
+-Dans Groups, cliquer sur le groupe admin (ou viewer, selon le niveau d’accès souhaité).
+
+-Cliquer sur Add user to group (bouton à droite).
+
+-Sélectionner l’utilisateur dans la liste.
+
+-Cliquer sur Add pour confirmer.
